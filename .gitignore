@@ -1,0 +1,25 @@
+# Виртуальное окружение
+venv/
+.venv/
+
+# Кэш и байт-код Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Файлы IDE
+.vscode/
+.idea/
+
+# Файлы сборки
+build/
+dist/
+*.egg-info/
+
+# Логи
+*.log
+
+# Файлы секретов
+.env
+redis-data
